@@ -1,0 +1,46 @@
+@Base_URL =http://localhost:3001
+
+###  products /
+
+GET {{Base_URL}}/products
+
+
+### products /id
+
+GET {{Base_URL}}/products/2
+
+
+
+### add/id
+
+POST {{Base_URL}}/products/2
+Content-Type: application/json
+{ "name": "Monitor", "price": 3500 }
+
+
+### update/product
+
+PUT {{Base_URL}}/products/1
+Content-Type: application/json
+
+{ "name": "Gaming Keyboard", "price": 1200 }
+
+
+### update/product
+
+PATCH {{Base_URL}}/products/1
+Content-Type: application/json
+
+{ "price": 999 }
+
+
+### delete/product
+
+DELETE  {{Base_URL}}/products/1
+
+
+### search/product
+
+GET {{Base_URL}}/products/search?name=use
+
+
